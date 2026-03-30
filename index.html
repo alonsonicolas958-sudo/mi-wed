@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>servicio tecnico.com</title>
+
+    <style>
+        body {
+            background-color: #0f172a;
+            color: white;
+            font-family: Arial;
+            margin: 0;
+            padding-top: 70px;
+        }
+
+        nav {
+            background-color: #020617;
+            padding: 15px;
+            text-align: center;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: #22c55e;
+        }
+
+        header {
+            background-color: #020617;
+            padding: 20px;
+            text-align: center;
+        }
+
+        section {
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #22c55e;
+        }
+
+        /* IMAGEN */
+        .contenedor {
+            position: relative;
+            display: inline-block;
+        }
+
+        .contenedor img {
+            width: 100%;
+            max-width: 700px; /* ahora más grande */
+            height: auto;
+            border-radius: 10px;
+            transition: transform 0.3s, filter 0.3s, box-shadow 0.3s;
+        }
+
+        .contenedor img:hover {
+            transform: scale(1.1);
+            filter: brightness(0.7);
+            box-shadow: 0 0 30px #22c55e; /* efecto glow */
+        }
+
+        .texto {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0.8);
+            color: white;
+            font-size: 22px;
+            opacity: 0;
+            transition: opacity 0.3s, transform 0.3s;
+        }
+
+        .contenedor:hover .texto {
+            opacity: 1;
+            transform: translate(-50%, -50%) scale(1);
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #22c55e;
+            border: none;
+            color: black;
+            cursor: pointer;
+            border-radius: 8px;
+        }
+
+        /* MEDIA QUERIES para pantallas pequeñas */
+        @media (max-width: 768px) {
+            .contenedor img {
+                max-width: 90%;
+            }
+
+            nav a {
+                font-size: 16px;
+                margin: 0 10px;
+            }
+
+            .texto {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <header>
+        <h1>ElectroSur 🔧</h1>
+        <p>Servicio técnico electrónico general</p>
+    </header>
+
+    <section id="inicio">
+        <h2>Sobre mí</h2>
+        <p>Reparación y mantenimiento tecnico en general</p>
+
+        <div class="contenedor">
+            <img src="foto.jpg" alt="Reparaciones profesionales">
+            <div class="texto">Reparaciones profesionales 🔧</div>
+        </div>
+    </section>
+
+    <section id="servicios">
+        <h2>Servicios</h2>
+        <p>✔ Reparación y mantenimiento de consolas mixer</p>
+        <p>✔ reparacion y manteniminto de parlantes activos y pasivos</p>
+        <p>✔ Diagnóstico técnico en general</p>
+        <p>✔ Mantenimiento y reparacion de instrumentos electrófonos</p>
+        <p>✔ Instalación y reparacion de sistemas de audio car</p>
+        <p>✔ Ajuste y calibración de mixers y parlantes activos</p>
+        <p>✔ reparacion de tv</p>
+        <p>✔ reparacion y mantenimiento de netbooks y pc de escritorio </p>
+        <p>✔ repacion de linea blanca</p>
+        <p>✔ reparacion de automotriz</p>
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <a href="https://wa.me/5492974215030" target="_blank">
+            <button>Contactar por WhatsApp 📲</button>
+        </a>
+    </section>
+
+</body>
+</html>
